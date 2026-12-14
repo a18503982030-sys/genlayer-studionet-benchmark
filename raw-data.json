@@ -1,0 +1,638 @@
+{
+  "meta": {
+    "started_at": "2026-12-14T03:06:23.063Z",
+    "chain": "studionet (61999)",
+    "sdk": "genlayer-js 2.2.0",
+    "sender": "0x1ce3023FdfE3931D8492511ab2E68622b27641C3",
+    "contracts": {
+      "MilestoneAcceptanceJudge": "0x81665CaB593cab3fd9F57bec5FEac38C022AF090",
+      "ClaimCheck": "0x0b80F2c294B7FCF0e8d5ACBF08952DE4546A32D9"
+    },
+    "params": {
+      "reads_per_contract": 20,
+      "writes_per_contract": 3,
+      "adjudications_per_contract": 2
+    },
+    "finished_at": "2026-12-14T03:11:19.007Z"
+  },
+  "reads": [
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 0,
+      "ok": true,
+      "ms": 1687,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 1,
+      "ok": true,
+      "ms": 447,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 2,
+      "ok": true,
+      "ms": 768,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 3,
+      "ok": true,
+      "ms": 476,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 4,
+      "ok": true,
+      "ms": 475,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 5,
+      "ok": true,
+      "ms": 553,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 6,
+      "ok": true,
+      "ms": 587,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 7,
+      "ok": true,
+      "ms": 432,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 8,
+      "ok": true,
+      "ms": 756,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 9,
+      "ok": true,
+      "ms": 564,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 10,
+      "ok": true,
+      "ms": 471,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 11,
+      "ok": true,
+      "ms": 528,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 12,
+      "ok": true,
+      "ms": 490,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 13,
+      "ok": true,
+      "ms": 546,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 14,
+      "ok": true,
+      "ms": 708,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 15,
+      "ok": true,
+      "ms": 511,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 16,
+      "ok": true,
+      "ms": 528,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 17,
+      "ok": true,
+      "ms": 514,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 18,
+      "ok": true,
+      "ms": 544,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 19,
+      "ok": true,
+      "ms": 518,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 0,
+      "ok": true,
+      "ms": 455,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 1,
+      "ok": true,
+      "ms": 443,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 2,
+      "ok": true,
+      "ms": 527,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 3,
+      "ok": true,
+      "ms": 467,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 4,
+      "ok": true,
+      "ms": 425,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 5,
+      "ok": true,
+      "ms": 487,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 6,
+      "ok": true,
+      "ms": 428,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 7,
+      "ok": true,
+      "ms": 638,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 8,
+      "ok": true,
+      "ms": 443,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 9,
+      "ok": true,
+      "ms": 502,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 10,
+      "ok": true,
+      "ms": 563,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 11,
+      "ok": true,
+      "ms": 533,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 12,
+      "ok": true,
+      "ms": 470,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 13,
+      "ok": true,
+      "ms": 604,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 14,
+      "ok": true,
+      "ms": 508,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 15,
+      "ok": true,
+      "ms": 552,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 16,
+      "ok": true,
+      "ms": 425,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 17,
+      "ok": true,
+      "ms": 516,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 18,
+      "ok": true,
+      "ms": 530,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 19,
+      "ok": true,
+      "ms": 417,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    }
+  ],
+  "writes": [
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "functionName": "create_job",
+      "i": 0,
+      "ok": true,
+      "tx": "0xeb638ec306d54a0fb8ab7eb0988eb566f563c785672fd801aeff3ecbe0922918",
+      "submit_ms": 1928,
+      "accepted_ms": 8126,
+      "final_status": "ACCEPTED",
+      "error": null,
+      "status_timeline": [
+        {
+          "status": "ACCEPTED",
+          "at_ms": 8126
+        }
+      ],
+      "fee_estimate": "per-write",
+      "fee_value": "377414400010352",
+      "execution_result": "FINISHED_WITH_RETURN",
+      "consensus_result": "MAJORITY_AGREE"
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "functionName": "create_job",
+      "i": 1,
+      "ok": true,
+      "tx": "0xb5a1e3020b878b0c1627db224172853071ed088e89023d1166d14c0f34105c8d",
+      "submit_ms": 1877,
+      "accepted_ms": 8470,
+      "final_status": "ACCEPTED",
+      "error": null,
+      "status_timeline": [
+        {
+          "status": "ACCEPTED",
+          "at_ms": 8470
+        }
+      ],
+      "fee_estimate": "per-write",
+      "fee_value": "377414400010352",
+      "execution_result": "FINISHED_WITH_RETURN",
+      "consensus_result": "MAJORITY_AGREE"
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "functionName": "create_job",
+      "i": 2,
+      "ok": true,
+      "tx": "0x19adc31f9e306e8c9aef541d0f9a5088a1a2a94929eaa6069b5ecfa2ddf31a2a",
+      "submit_ms": 2683,
+      "accepted_ms": 8719,
+      "final_status": "ACCEPTED",
+      "error": null,
+      "status_timeline": [
+        {
+          "status": "ACCEPTED",
+          "at_ms": 8718
+        }
+      ],
+      "fee_estimate": "per-write",
+      "fee_value": "377414400010352",
+      "execution_result": "FINISHED_WITH_RETURN",
+      "consensus_result": "MAJORITY_AGREE"
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "functionName": "submit_deliverable",
+      "job_id": 1,
+      "ok": true,
+      "tx": "0xde271909cca9f8355f1d9ebe701940679a678324291d5fca1cf1d2b70ef2ad76",
+      "submit_ms": 1912,
+      "accepted_ms": 14133,
+      "final_status": "ACCEPTED",
+      "error": null,
+      "status_timeline": [
+        {
+          "status": "COMMITTING",
+          "at_ms": 7637
+        },
+        {
+          "status": "ACCEPTED",
+          "at_ms": 14133
+        }
+      ],
+      "fee_estimate": "per-write",
+      "fee_value": "377414400010352",
+      "execution_result": "FINISHED_WITH_RETURN",
+      "consensus_result": "MAJORITY_AGREE"
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "functionName": "submit_deliverable",
+      "job_id": 2,
+      "ok": true,
+      "tx": "0xef202e1ce5eaa5ff37f16b498489a78a181a534b3c2a042fed440ff7cd6fbf42",
+      "submit_ms": 2478,
+      "accepted_ms": 10384,
+      "final_status": "ACCEPTED",
+      "error": null,
+      "status_timeline": [
+        {
+          "status": "ACCEPTED",
+          "at_ms": 10384
+        }
+      ],
+      "fee_estimate": "per-write",
+      "fee_value": "377414400010352",
+      "execution_result": "FINISHED_WITH_RETURN",
+      "consensus_result": "MAJORITY_AGREE"
+    },
+    {
+      "contract": "ClaimCheck",
+      "functionName": "submit_claim",
+      "i": 0,
+      "statement": "The chemical symbol for water is H2O.",
+      "source_url": "https://en.wikipedia.org/wiki/Water",
+      "ok": true,
+      "tx": "0x2f3cc209fe82e0b77ba6e62dcc44a01a2bd3ef9637b1e72e72dbf4934ea5bb98",
+      "submit_ms": 2130,
+      "accepted_ms": 9245,
+      "final_status": "ACCEPTED",
+      "error": null,
+      "status_timeline": [
+        {
+          "status": "ACCEPTED",
+          "at_ms": 9245
+        }
+      ],
+      "fee_estimate": "per-write",
+      "fee_value": "377414400010352",
+      "execution_result": "FINISHED_WITH_RETURN",
+      "consensus_result": "MAJORITY_AGREE"
+    },
+    {
+      "contract": "ClaimCheck",
+      "functionName": "submit_claim",
+      "i": 1,
+      "statement": "The Eiffel Tower is located in Berlin.",
+      "source_url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+      "ok": true,
+      "tx": "0x587eafbb0cccf39689623ad90086cbc54bc098a8eadf41f3c1a8f79cc733aa8c",
+      "submit_ms": 2937,
+      "accepted_ms": 9003,
+      "final_status": "ACCEPTED",
+      "error": null,
+      "status_timeline": [
+        {
+          "status": "ACCEPTED",
+          "at_ms": 9002
+        }
+      ],
+      "fee_estimate": "per-write",
+      "fee_value": "377414400010352",
+      "execution_result": "FINISHED_WITH_RETURN",
+      "consensus_result": "MAJORITY_AGREE"
+    },
+    {
+      "contract": "ClaimCheck",
+      "functionName": "submit_claim",
+      "i": 2,
+      "statement": "GenLayer describes itself as the intelligence layer / AI-native blockchain project on its homepage.",
+      "source_url": "https://www.genlayer.com/",
+      "ok": true,
+      "tx": "0x412d0f9eeca6f026c351adb86ce61709dabf81b74d23ccc8f69287c55e2f4e56",
+      "submit_ms": 2188,
+      "accepted_ms": 8024,
+      "final_status": "ACCEPTED",
+      "error": null,
+      "status_timeline": [
+        {
+          "status": "ACCEPTED",
+          "at_ms": 8024
+        }
+      ],
+      "fee_estimate": "per-write",
+      "fee_value": "377414400010352",
+      "execution_result": "FINISHED_WITH_RETURN",
+      "consensus_result": "MAJORITY_AGREE"
+    }
+  ],
+  "adjudications": [
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "functionName": "adjudicate",
+      "job_id": 1,
+      "ok": false,
+      "tx": "0xdca6d82928534aaed3978db2ef956e1b96c035ad9da97f453ca3a4b6384d3e16",
+      "submit_ms": 9323,
+      "accepted_ms": 22622,
+      "final_status": "ACCEPTED",
+      "error": null,
+      "status_timeline": [
+        {
+          "status": "PENDING",
+          "at_ms": 16210
+        },
+        {
+          "status": "ACCEPTED",
+          "at_ms": 22617
+        }
+      ],
+      "fee_estimate": "generic-fallback",
+      "fee_estimate_error": "InternalRpcError: An internal error was received.\n\nDetails: GenVM internal error\nVersion: viem@2.58.13",
+      "fee_value": "100000000000010352",
+      "execution_result": "FINISHED_WITH_ERROR",
+      "consensus_result": "NO_MAJORITY"
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "functionName": "adjudicate",
+      "job_id": 2,
+      "ok": true,
+      "tx": "0xd449d39b2a0f4d5b3145539d72b60b70ef77da29bed712b0f37fcd84cdb32f4b",
+      "submit_ms": 8211,
+      "accepted_ms": 25874,
+      "final_status": "ACCEPTED",
+      "error": null,
+      "status_timeline": [
+        {
+          "status": "COMMITTING",
+          "at_ms": 13961
+        },
+        {
+          "status": "REVEALING",
+          "at_ms": 19838
+        },
+        {
+          "status": "ACCEPTED",
+          "at_ms": 25873
+        }
+      ],
+      "fee_estimate": "per-write",
+      "fee_value": "383520000010352",
+      "execution_result": "FINISHED_WITH_RETURN",
+      "consensus_result": "MAJORITY_AGREE",
+      "result_after": "{\"job_id\": 2, \"client\": \"0x1ce3023FdfE3931D8492511ab2E68622b27641C3\", \"worker\": \"0x1ce3023FdfE3931D8492511ab2E68622b27641C3\", \"title\": \"Benchmark job 2026-12-14 03:06 #1\", \"criteria\": \"Deliverable page must state that GenLayer is a blockchain for AI-native applications (or equivalent wording).\", \"deliverable_url\": \"https://www.genlayer.com/\", \"status\": \"rejected\", \"verdict\": \"fail\", \"reason\": \"The page describes GenLayer as an 'adjudication layer for the agentic economy' offering 'decentralized AI consensus,' but does not state that it is a blockchain for AI-native applications or provide clea"
+    },
+    {
+      "contract": "ClaimCheck",
+      "functionName": "verify",
+      "claim_id": 1,
+      "ok": true,
+      "tx": "0xbe41eeca1f3b4f3f7d14033c4d754b6a647d6964648b5ae805ff4ce906a70ac9",
+      "submit_ms": 10367,
+      "accepted_ms": 27961,
+      "final_status": "ACCEPTED",
+      "error": null,
+      "status_timeline": [
+        {
+          "status": "PROPOSING",
+          "at_ms": 16179
+        },
+        {
+          "status": "COMMITTING",
+          "at_ms": 21977
+        },
+        {
+          "status": "ACCEPTED",
+          "at_ms": 27960
+        }
+      ],
+      "fee_estimate": "per-write",
+      "fee_value": "382156800010352",
+      "execution_result": "FINISHED_WITH_RETURN",
+      "consensus_result": "MAJORITY_AGREE",
+      "result_after": "{\"claim_id\": 1, \"submitter\": \"0x1ce3023FdfE3931D8492511ab2E68622b27641C3\", \"statement\": \"The chemical symbol for water is H2O.\", \"source_url\": \"https://en.wikipedia.org/wiki/Water\", \"status\": \"verified\", \"verdict\": \"supported\", \"evidence\": \"Water is an inorganic compound with the chemical formula H2O.\", \"explanation\": \"The page explicitly identifies H2O as water\\u2019s chemical formula, supporting the claim\\u2019s intended meaning. The page uses the more precise term \\u201cchemical formula\\u201d rather than \\u201cchemical symbol.\\u201d\", \"confidence\": 99}"
+    },
+    {
+      "contract": "ClaimCheck",
+      "functionName": "verify",
+      "claim_id": 2,
+      "ok": true,
+      "tx": "0xff2a95f527044aead2e29dc77245779b4af4ebc8be50639a764affbf63de4176",
+      "submit_ms": 12980,
+      "accepted_ms": 30507,
+      "final_status": "ACCEPTED",
+      "error": null,
+      "status_timeline": [
+        {
+          "status": "PROPOSING",
+          "at_ms": 18773
+        },
+        {
+          "status": "COMMITTING",
+          "at_ms": 24574
+        },
+        {
+          "status": "ACCEPTED",
+          "at_ms": 30507
+        }
+      ],
+      "fee_estimate": "per-write",
+      "fee_value": "381465600010352",
+      "execution_result": "FINISHED_WITH_RETURN",
+      "consensus_result": "MAJORITY_AGREE",
+      "result_after": "{\"claim_id\": 2, \"submitter\": \"0x1ce3023FdfE3931D8492511ab2E68622b27641C3\", \"statement\": \"The Eiffel Tower is located in Berlin.\", \"source_url\": \"https://en.wikipedia.org/wiki/Eiffel_Tower\", \"status\": \"verified\", \"verdict\": \"refuted\", \"evidence\": \"The Eiffel Tower is a lattice tower on the Champ de Mars in Paris, France.\", \"explanation\": \"The page states the tower is in Paris, France (7th arrondissement), which directly contradicts the claim that it is in Berlin.\", \"confidence\": 99}"
+    }
+  ]
+}

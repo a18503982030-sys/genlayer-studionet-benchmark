@@ -1,0 +1,8 @@
+{
+  "name": "genlayer-studionet-benchmark",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Performance benchmark of Intelligent Contract execution on GenLayer Studionet",
+  "license": "MIT",
+  "dependencies": { "genlayer-js": "2.2.0" }
+}

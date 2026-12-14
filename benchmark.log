@@ -1,0 +1,77 @@
+sender 0x1ce3023FdfE3931D8492511ab2E68622b27641C3
+READ MilestoneAcceptanceJudge #0 ok 1687ms
+READ MilestoneAcceptanceJudge #1 ok 447ms
+READ MilestoneAcceptanceJudge #2 ok 768ms
+READ MilestoneAcceptanceJudge #3 ok 476ms
+READ MilestoneAcceptanceJudge #4 ok 475ms
+READ MilestoneAcceptanceJudge #5 ok 553ms
+READ MilestoneAcceptanceJudge #6 ok 587ms
+READ MilestoneAcceptanceJudge #7 ok 432ms
+READ MilestoneAcceptanceJudge #8 ok 756ms
+READ MilestoneAcceptanceJudge #9 ok 564ms
+READ MilestoneAcceptanceJudge #10 ok 471ms
+READ MilestoneAcceptanceJudge #11 ok 528ms
+READ MilestoneAcceptanceJudge #12 ok 490ms
+READ MilestoneAcceptanceJudge #13 ok 546ms
+READ MilestoneAcceptanceJudge #14 ok 708ms
+READ MilestoneAcceptanceJudge #15 ok 511ms
+READ MilestoneAcceptanceJudge #16 ok 528ms
+READ MilestoneAcceptanceJudge #17 ok 514ms
+READ MilestoneAcceptanceJudge #18 ok 544ms
+READ MilestoneAcceptanceJudge #19 ok 518ms
+READ ClaimCheck #0 ok 455ms
+READ ClaimCheck #1 ok 443ms
+READ ClaimCheck #2 ok 527ms
+READ ClaimCheck #3 ok 467ms
+READ ClaimCheck #4 ok 425ms
+READ ClaimCheck #5 ok 487ms
+READ ClaimCheck #6 ok 428ms
+READ ClaimCheck #7 ok 638ms
+READ ClaimCheck #8 ok 443ms
+READ ClaimCheck #9 ok 502ms
+READ ClaimCheck #10 ok 563ms
+READ ClaimCheck #11 ok 533ms
+READ ClaimCheck #12 ok 470ms
+READ ClaimCheck #13 ok 604ms
+READ ClaimCheck #14 ok 508ms
+READ ClaimCheck #15 ok 552ms
+READ ClaimCheck #16 ok 425ms
+READ ClaimCheck #17 ok 516ms
+READ ClaimCheck #18 ok 530ms
+READ ClaimCheck #19 ok 417ms
+JUDGE stats before {"jobs_created":0,"total_accepted":0,"total_rejected":0}
+WRITE MilestoneAcceptanceJudge.create_job submitted 0xeb638ec306d54a0fb8ab7eb0988eb566f563c785672fd801aeff3ecbe0922918 in 1928ms
+  MilestoneAcceptanceJudge.create_job -> ACCEPTED at 8126ms
+WRITE MilestoneAcceptanceJudge.create_job submitted 0xb5a1e3020b878b0c1627db224172853071ed088e89023d1166d14c0f34105c8d in 1877ms
+  MilestoneAcceptanceJudge.create_job -> ACCEPTED at 8470ms
+WRITE MilestoneAcceptanceJudge.create_job submitted 0x19adc31f9e306e8c9aef541d0f9a5088a1a2a94929eaa6069b5ecfa2ddf31a2a in 2683ms
+  MilestoneAcceptanceJudge.create_job -> ACCEPTED at 8718ms
+WRITE MilestoneAcceptanceJudge.submit_deliverable submitted 0xde271909cca9f8355f1d9ebe701940679a678324291d5fca1cf1d2b70ef2ad76 in 1912ms
+  MilestoneAcceptanceJudge.submit_deliverable -> COMMITTING at 7637ms
+  MilestoneAcceptanceJudge.submit_deliverable -> ACCEPTED at 14133ms
+WRITE MilestoneAcceptanceJudge.submit_deliverable submitted 0xef202e1ce5eaa5ff37f16b498489a78a181a534b3c2a042fed440ff7cd6fbf42 in 2478ms
+  MilestoneAcceptanceJudge.submit_deliverable -> ACCEPTED at 10384ms
+GenLayer RPC error (sim_estimateTransactionFees): GenVM internal error
+WRITE MilestoneAcceptanceJudge.adjudicate submitted 0xdca6d82928534aaed3978db2ef956e1b96c035ad9da97f453ca3a4b6384d3e16 in 9323ms
+  MilestoneAcceptanceJudge.adjudicate -> PENDING at 16210ms
+  MilestoneAcceptanceJudge.adjudicate -> ACCEPTED at 22617ms
+WRITE MilestoneAcceptanceJudge.adjudicate submitted 0xd449d39b2a0f4d5b3145539d72b60b70ef77da29bed712b0f37fcd84cdb32f4b in 8211ms
+  MilestoneAcceptanceJudge.adjudicate -> COMMITTING at 13961ms
+  MilestoneAcceptanceJudge.adjudicate -> REVEALING at 19838ms
+  MilestoneAcceptanceJudge.adjudicate -> ACCEPTED at 25873ms
+CLAIMCHECK stats before {"claims_submitted":0,"total_supported":0,"total_refuted":0,"total_unverifiable":0}
+WRITE ClaimCheck.submit_claim submitted 0x2f3cc209fe82e0b77ba6e62dcc44a01a2bd3ef9637b1e72e72dbf4934ea5bb98 in 2130ms
+  ClaimCheck.submit_claim -> ACCEPTED at 9245ms
+WRITE ClaimCheck.submit_claim submitted 0x587eafbb0cccf39689623ad90086cbc54bc098a8eadf41f3c1a8f79cc733aa8c in 2937ms
+  ClaimCheck.submit_claim -> ACCEPTED at 9002ms
+WRITE ClaimCheck.submit_claim submitted 0x412d0f9eeca6f026c351adb86ce61709dabf81b74d23ccc8f69287c55e2f4e56 in 2188ms
+  ClaimCheck.submit_claim -> ACCEPTED at 8024ms
+WRITE ClaimCheck.verify submitted 0xbe41eeca1f3b4f3f7d14033c4d754b6a647d6964648b5ae805ff4ce906a70ac9 in 10367ms
+  ClaimCheck.verify -> PROPOSING at 16179ms
+  ClaimCheck.verify -> COMMITTING at 21977ms
+  ClaimCheck.verify -> ACCEPTED at 27960ms
+WRITE ClaimCheck.verify submitted 0xff2a95f527044aead2e29dc77245779b4af4ebc8be50639a764affbf63de4176 in 12980ms
+  ClaimCheck.verify -> PROPOSING at 18773ms
+  ClaimCheck.verify -> COMMITTING at 24574ms
+  ClaimCheck.verify -> ACCEPTED at 30507ms
+DONE {"reads":40,"writes":8,"adjudications":4}

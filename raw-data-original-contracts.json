@@ -1,0 +1,421 @@
+{
+  "meta": {
+    "started_at": "2026-12-14T02:59:43.896Z",
+    "chain": "studionet (61999)",
+    "sdk": "genlayer-js 2.2.0",
+    "sender": "0x1ce3023FdfE3931D8492511ab2E68622b27641C3",
+    "contracts": {
+      "MilestoneAcceptanceJudge": "0xdB1E3a95e1D3c972a7Cf70186DD1916041A37eA3",
+      "ClaimCheck": "0x6bC9D6158a2FE3f54608d8ecBec395B32C02B6A1"
+    },
+    "params": {
+      "reads_per_contract": 20,
+      "writes_per_contract": 3,
+      "adjudications_per_contract": 2
+    },
+    "finished_at": "2026-12-14T03:00:41.415Z"
+  },
+  "reads": [
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 0,
+      "ok": true,
+      "ms": 2209,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 1,
+      "ok": true,
+      "ms": 501,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 2,
+      "ok": false,
+      "ms": 643,
+      "result": null,
+      "error": "JsonRpcVersionUnsupportedError: Version of JSON-RPC protocol is not supported.\n\nDetails: Server busy: all 8 execution slots occupied, retry later\nVersion: viem@2.58.13"
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 3,
+      "ok": true,
+      "ms": 530,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 4,
+      "ok": true,
+      "ms": 558,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 5,
+      "ok": true,
+      "ms": 2253,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 6,
+      "ok": true,
+      "ms": 638,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 7,
+      "ok": true,
+      "ms": 515,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 8,
+      "ok": true,
+      "ms": 642,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 9,
+      "ok": true,
+      "ms": 521,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 10,
+      "ok": true,
+      "ms": 562,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 11,
+      "ok": true,
+      "ms": 524,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 12,
+      "ok": true,
+      "ms": 793,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 13,
+      "ok": true,
+      "ms": 1308,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 14,
+      "ok": true,
+      "ms": 740,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 15,
+      "ok": true,
+      "ms": 967,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 16,
+      "ok": true,
+      "ms": 893,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 17,
+      "ok": true,
+      "ms": 1391,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 18,
+      "ok": true,
+      "ms": 853,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "i": 19,
+      "ok": true,
+      "ms": 928,
+      "result": "{\"jobs_created\": 0, \"total_accepted\": 0, \"total_rejected\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 0,
+      "ok": true,
+      "ms": 826,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 1,
+      "ok": true,
+      "ms": 735,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 2,
+      "ok": true,
+      "ms": 1260,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 3,
+      "ok": true,
+      "ms": 772,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 4,
+      "ok": true,
+      "ms": 697,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 5,
+      "ok": true,
+      "ms": 814,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 6,
+      "ok": true,
+      "ms": 795,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 7,
+      "ok": true,
+      "ms": 863,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 8,
+      "ok": true,
+      "ms": 1764,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 9,
+      "ok": true,
+      "ms": 1005,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 10,
+      "ok": false,
+      "ms": 604,
+      "result": null,
+      "error": "UnknownRpcError: An unknown RPC error occurred.\n\nDetails: Rate limit exceeded: 30 requests per minute\nVersion: viem@2.58.13"
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 11,
+      "ok": true,
+      "ms": 6101,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 12,
+      "ok": true,
+      "ms": 5682,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 13,
+      "ok": true,
+      "ms": 1328,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 14,
+      "ok": true,
+      "ms": 1076,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 15,
+      "ok": true,
+      "ms": 1017,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 16,
+      "ok": true,
+      "ms": 663,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 17,
+      "ok": true,
+      "ms": 654,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 18,
+      "ok": true,
+      "ms": 1116,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    },
+    {
+      "contract": "ClaimCheck",
+      "i": 19,
+      "ok": true,
+      "ms": 1335,
+      "result": "{\"claims_submitted\": 0, \"total_supported\": 0, \"total_refuted\": 0, \"total_unverifiable\": 0}",
+      "error": null
+    }
+  ],
+  "writes": [
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "functionName": "create_job",
+      "i": 0,
+      "ok": false,
+      "tx": null,
+      "submit_ms": 1261,
+      "accepted_ms": null,
+      "final_status": null,
+      "error": "InvalidInputRpcError: Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nDetails: execution failed\nVersion: viem@2.58.13",
+      "status_timeline": []
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "functionName": "create_job",
+      "i": 1,
+      "ok": false,
+      "tx": null,
+      "submit_ms": 1340,
+      "accepted_ms": null,
+      "final_status": null,
+      "error": "InvalidInputRpcError: Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nDetails: execution failed\nVersion: viem@2.58.13",
+      "status_timeline": []
+    },
+    {
+      "contract": "MilestoneAcceptanceJudge",
+      "functionName": "create_job",
+      "i": 2,
+      "ok": false,
+      "tx": null,
+      "submit_ms": 1725,
+      "accepted_ms": null,
+      "final_status": null,
+      "error": "InvalidInputRpcError: Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nDetails: execution failed\nVersion: viem@2.58.13",
+      "status_timeline": []
+    },
+    {
+      "contract": "ClaimCheck",
+      "functionName": "submit_claim",
+      "i": 0,
+      "statement": "The chemical symbol for water is H2O.",
+      "source_url": "https://en.wikipedia.org/wiki/Water",
+      "ok": false,
+      "tx": null,
+      "submit_ms": 1709,
+      "accepted_ms": null,
+      "final_status": null,
+      "error": "InvalidInputRpcError: Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nDetails: execution failed\nVersion: viem@2.58.13",
+      "status_timeline": []
+    },
+    {
+      "contract": "ClaimCheck",
+      "functionName": "submit_claim",
+      "i": 1,
+      "statement": "The Eiffel Tower is located in Berlin.",
+      "source_url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+      "ok": false,
+      "tx": null,
+      "submit_ms": 910,
+      "accepted_ms": null,
+      "final_status": null,
+      "error": "InvalidInputRpcError: Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nDetails: execution failed\nVersion: viem@2.58.13",
+      "status_timeline": []
+    },
+    {
+      "contract": "ClaimCheck",
+      "functionName": "submit_claim",
+      "i": 2,
+      "statement": "GenLayer describes itself as the intelligence layer / AI-native blockchain project on its homepage.",
+      "source_url": "https://www.genlayer.com/",
+      "ok": false,
+      "tx": null,
+      "submit_ms": 1376,
+      "accepted_ms": null,
+      "final_status": null,
+      "error": "InvalidInputRpcError: Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nDetails: execution failed\nVersion: viem@2.58.13",
+      "status_timeline": []
+    }
+  ],
+  "adjudications": []
+}

@@ -1,0 +1,16 @@
+{
+  "MilestoneAcceptanceJudge": {
+    "deploy_tx": "0x94db6b81e1ddcc780ed752f8ccb01c28627176c692b402751e928cf133da8e7b",
+    "ms": 14243,
+    "status": "ACCEPTED",
+    "exec": "FINISHED_WITH_RETURN",
+    "recipient": "0x81665CaB593cab3fd9F57bec5FEac38C022AF090"
+  },
+  "ClaimCheck": {
+    "deploy_tx": "0x12d27353646fe450258cf2dbfd9e12155d4fa996c032b3a03f12e7fdb87d6f85",
+    "ms": 8083,
+    "status": "ACCEPTED",
+    "exec": "FINISHED_WITH_RETURN",
+    "recipient": "0x0b80F2c294B7FCF0e8d5ACBF08952DE4546A32D9"
+  }
+}
